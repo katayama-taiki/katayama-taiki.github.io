@@ -16,6 +16,7 @@ Education
 * Bachelor of Engineering in Mathematics (Major in Statistics), Keio University, 2025
   * Supervisor: Kei Kobayashi
 
+<!--
 Work experience
 ======
 * Spring 2024: Academic Pages Collaborator
@@ -32,16 +33,23 @@ Work experience
   * GitHub University
   * Duties included: Tagging issues
   * Supervisor: Professor Git
-  
+-->
+
 Skills
 ======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+- **Programming & Tools**
+  - Python, R, C 
+  - Git / GitHub, Linux, Docker, LaTeX
 
+- **Research Methods & Interests**
+  - Explainable AI (XAI), Mathematical Statistics
+  - Information Geometry, Bayesian Inference, Probabilistic Modelling, Deep Learning, Reinforcement Learning, Optimisation
+  
+- **Languages**
+  - Japanese (Native)
+  - English (Fluent — IELTS Academic: Overall 7.5 / CEFR C1; L: 7.0, R: 8.5, W: 6.5, S: 7.0, Oct 2025)
+  - French (Basic Conversational)
+<!--
 Publications
 ======
   <ul>{% for post in site.publications reversed %}
@@ -63,3 +71,4 @@ Teaching
 Service and leadership
 ======
 * Currently signed in to 43 different slack teams
+-->
