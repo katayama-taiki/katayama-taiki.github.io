@@ -11,10 +11,10 @@ redirect_from:
 
 Education
 ======
-* MSc Computational Statistics and Machine Learning, University College London, 2026 (Distinction)
-  * Supervisor: Mirco Musolesi
-* Bachelor of Engineering in Mathematics (Major in Statistics), Keio University, 2025
-  * Supervisor: Kei Kobayashi
+* MSc Computational Statistics and Machine Learning, Department of Computer Science, Faculty of Engineering Sciences, University College London, 2026 (Distinction)
+  * Supervisor: Prof. Mirco Musolesi
+* BEng in Statistics, Department of Mathematics, Faculty of Science and Technology, Keio University, 2025
+  * Supervisor: Prof. Kei Kobayashi
 
 <!--
 Work experience
