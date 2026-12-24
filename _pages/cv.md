@@ -49,6 +49,7 @@ Skills
   - Japanese (Native)
   - English (Fluent — IELTS Academic: Overall 7.5 / CEFR C1; L: 7.0, R: 8.5, W: 6.5, S: 7.0, Oct 2025)
   - French (Basic Conversational)
+
 <!--
 Publications
 ======
