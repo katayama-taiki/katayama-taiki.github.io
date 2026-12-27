@@ -23,7 +23,7 @@ repository               : "academicpages/academicpages.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  # avatar           : "profile.png"
+  avatar           : "profile.png"
   name             : "Taiki Katayama/片山 大暉"
   pronouns         : # example: "she/her"  
   bio              : "BEng Statistics (Keio) | MSc CSML (UCL)"
