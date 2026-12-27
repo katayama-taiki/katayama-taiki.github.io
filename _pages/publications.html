@@ -11,26 +11,23 @@ author_profile: true
 
 {% include base_path %}
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
+<h2>MSc Dissertation</h2><hr />
 
-
-
+<div class="list__item">
+  <article class="archive__item">
+    <h2 class="archive__item-title" itemprop="headline">
+      <a href="{{ base_path }}/files/Master_Thesis_Taiki_Katayama.pdf" target="_blank" rel="noopener">Geometric Interpretation of Synergy in Machine Learning Models</a>
+    </h2>
+    <p>
+      Department of Computer Science, University College London, 2026<br />
+      Supervisor: Prof. Mirco Musolesi
+    </p>
+    <p class="archive__item-excerpt">
+      Modern machine learning models increasingly rely on interpretability methods to clarify how they integrate distributed information into cohesive representations. While traditional approaches based on Partial Information Decomposition have provided foundational insights into this process, they face several limitations, namely a reliance on artificial discretisation that yields only static scalar quantities. Consequently, they are incapable of capturing the structural direction or the geometric trajectory of synergistic interactions during learning. To overcome these challenges, we propose a continuous information-geometric framework. By projecting empirical distributions onto hierarchically restricted submanifolds, our approach directly evaluates divergence, which visualises the dynamics on a statistical manifold. Simultaneously, our approach uniquely enables the precise measurement of spatial properties, such as directional alignment and parameter shift, without artificial quantisation. We validate this framework through empirical evaluations using the MNIST and CIFAR-10 datasets. Our geometric tracking uncovers a significant temporal decoupling: networks quickly resolve the structural direction of synergies early in training, while the calibration of interaction strengths requires extended periods. Most remarkably, we demonstrate that these macroscopic synergistic structures remain strictly invariant to significant mid-training drifts in the underlying base weights. Additionally, we demonstrate a preliminary extension to Large Language Models, visualising the interactions between attention heads in Transformer architectures.
+    </p>
+    <p>
+      <a href="{{ base_path }}/files/Master_Thesis_Taiki_Katayama.pdf" target="_blank" rel="noopener">Open PDF</a> |
+      <a href="{{ base_path }}/files/Master_Thesis_Taiki_Katayama.pdf" download>Download PDF</a>
+    </p>
+  </article>
+</div>
